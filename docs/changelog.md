@@ -2,6 +2,9 @@
 
 All notable changes to the rulebook will be documented here.
 
+### 01.12.2026
+* Addition of [Assigning a Club Responsible Person / Club Admins](https://gazhay.github.io/rules-clubladder/how-to/#assigning-a-club-responsible-person-club-admins).
+  
 ### 26.11.2026
 * Addition of [Club Ladder Log Viewer User Guide](https://gazhay.github.io/rules-clubladder/how-to/#club-ladder-log-viewer-user-guide).
 
