@@ -70,6 +70,13 @@ If a rider on a roster has unlinked their Zwift account, there will be a warning
 
 <img width="270" height="195" alt="Untitled" src="https://github.com/user-attachments/assets/00c1d244-4809-4faa-874d-1a087298a278" />
 
+## Assigning a Club Responsible Person / Club Admins
+
+<p><a href="files/club-admin-guide.pdf">Download the Club Admin guide (PDF)</a></p>
+
+<iframe src="files/club-admin-guide.pdf" width="100%" height="800" style="border:1px solid #ccc;">
+</iframe>
+
 ## Accepting / Creating an Auction Offer
 
 The preferred method of creating a challenge is using the “availability auction” feature.
