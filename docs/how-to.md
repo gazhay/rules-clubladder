@@ -73,13 +73,13 @@ If a rider on a roster has unlinked their Zwift account, there will be a warning
 ## Assigning a Club Responsible Person / Club Admins
 
 <p>
-  <a href="../club-admin-guide.pdf" target="_blank">
+  <a href="../club-admin-guide-4.pdf" target="_blank">
     Download the Club Admin guide (PDF)
   </a>
 </p>
 
 <iframe
-  src="../club-admin-guide.pdf"
+  src="../club-admin-guide-4.pdf"
   width="100%"
   height="800"
   style="border:1px solid #ccc;">
