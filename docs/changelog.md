@@ -2,6 +2,9 @@
 
 All notable changes to the rulebook will be documented here.
 
+### 04.12.2026
+* Addition of [Club Linking](https://gazhay.github.io/rules-clubladder/rules/#52-verification-account-linking).
+
 ### 02.12.2026
 * Update to [Assigning a Club Responsible Person / Club Admins](https://gazhay.github.io/rules-clubladder/how-to/#assigning-a-club-responsible-person-club-admins).
 
