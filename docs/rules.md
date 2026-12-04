@@ -95,7 +95,12 @@ External or secondary log recordings cannot be accepted as substitute
 
 1. **Mandatory Account Linking:** All riders must connect their Zwift account to their Ladder account and maintain an active authorisation link to be eligible to race. Unlinked riders will not receive points or results.
 Riders who participate in races unlinked to Zwift will receive a short 10 day suspension.
-2. **Spot Checks:** The Committee reserves the right to conduct random Rider Spot Checks to audit hardware pairing, data streams, and trainer difficulty compliance.
+2. **Zwift Club Linking:** As Zwift moves its focus from ZwiftPower to Zwift Clubs (via the Companion App), riders should link their Zwift profile to their Zwift Club now.
+   1. A Club's [Responsible Person](https://gazhay.github.io/rules-clubladder/how-to/#assigning-a-club-responsible-person-club-admins) can assign the Club's associated Zwift Club in the Club Settings on the Ladder website (e.g. ladder.cycleracing.club/club/12345).
+   2. If a Zwift Club has been assigned in the Club Settings, any rider claiming to belong to that Club on the Ladder website must also be a member of that Zwift Club. Riders who are not in the Zwift Club will not be able to join that Club's rosters.
+   3. If no Zwift Club has been assigned in the Club Settings, no Zwift Club check is made and riders can claim membership as they do now.
+   4. Clubs that want to restrict who can represent them on the Ladder must assign a Zwift Club in their Club Settings. Without one, the Ladder cannot check membership.
+3. **Spot Checks:** The Committee reserves the right to conduct random Rider Spot Checks to audit hardware pairing, data streams, and trainer difficulty compliance.
 
 ### 5.3 Faulty Equipment & Infringements
 
