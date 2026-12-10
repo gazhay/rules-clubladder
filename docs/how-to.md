@@ -195,7 +195,8 @@ The preferred method of creating and accepting a challenge is using the “[avai
 Event creation has transitioned from a manual process to something a bit more automated, meaning you are able to receive an event ID back within a few moments rather than waiting on an e-mail confirmation.
 **Note - event changes cannot be made within 60 minutes of the race start because this is prevented by Zwift.**
 
-With prior agreement from both teams, events can be re-scheduled up to 7 days from the original fixture, and no further. The Easiest way to do so is using the Change Event button (only seen by the team that chose the fixture course).
+With prior agreement from both teams, events can be re-scheduled up to 7 days from the original fixture, and no further. If a race cannot be rescheduled within the following 7 days, then one team must [Forfeit](https://gazhay.github.io/rules-clubladder/rules/#4-challenge-scheduling-rules) the fixture.
+The Easiest way to request a change is by using the Change Event button (only seen by the team that chose the fixture course).
 
 ### Using the “Change Event” Button.
 
