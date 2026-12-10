@@ -2,6 +2,9 @@
 
 All notable changes to the rulebook will be documented here.
 
+### 10.12.2026
+* Update to wording in [Route Selection](https://gazhay.github.io/rules-clubladder/route-selection/) and [Changing Race Event Details](https://gazhay.github.io/rules-clubladder/how-to/#changing-race-event-details) with regards to moving fixtures.
+
 ### 04.12.2026
 * Addition of [Club Linking](https://gazhay.github.io/rules-clubladder/rules/#52-verification-account-linking).
 
