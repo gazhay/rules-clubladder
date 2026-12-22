@@ -2,6 +2,9 @@
 
 All notable changes to the rulebook will be documented here.
 
+### 22.12.2026
+* Update to [Sanctions Table](https://gazhay.github.io/rules-clubladder/sanctions/) to align with [World Class Ability](https://gazhay.github.io/rules-clubladder/performance/#world-class-ability) allowing 14 days to verify whilst continuing to race.
+  
 ### 10.12.2026
 * Update to wording in [Route Selection](https://gazhay.github.io/rules-clubladder/route-selection/) and [Changing Race Event Details](https://gazhay.github.io/rules-clubladder/how-to/#changing-race-event-details) with regards to moving fixtures.
 
