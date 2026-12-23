@@ -2,6 +2,10 @@
 
 All notable changes to the rulebook will be documented here.
 
+
+### 23.12.2026
+* Published as Live Rulebook.
+
 ### 22.12.2026
 * Update to [Sanctions Table](https://gazhay.github.io/rules-clubladder/sanctions/) to align with [World Class Ability](https://gazhay.github.io/rules-clubladder/performance/#world-class-ability) allowing 14 days to verify whilst continuing to race.
   
