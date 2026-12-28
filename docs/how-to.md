@@ -58,6 +58,7 @@ If a rider on a roster has unlinked their Zwift account, there will be a warning
 ## Creating & Editing A Team
 
 1. Upon first login you will be greeted with “Register a team” button. You must create your team using the following format to differentiate between different teams from the same club: “Clubname” “Team Name””. Eg. “ESCO Picklebacks”. Complete all other details in the profile setup.
+
 2. Navigate to the “Team” tab [1] and add your riders by their Zwift ID [2]. After riders have been added and undertaken their first race, they will be locked into the roster until the next transfer window.
 
 <img width="550" height="305" alt="image(1)" src="https://github.com/user-attachments/assets/acdd3a6b-1d86-461d-9851-1841c3caa966" />
@@ -85,48 +86,59 @@ If a rider on a roster has unlinked their Zwift account, there will be a warning
   style="border:1px solid #ccc;">
 </iframe>
 
+## Auction Offers
+
 ## Accepting / Creating an Auction Offer
 
-The preferred method of creating a challenge is using the “availability auction” feature.
+The preferred way to set up a challenge is the “availability auction” feature. It is quick and instantly shows available to all teams within range of challenge, both above, and below you.
+you can only offer auctions for up to 1 week in advance, the same rule as directly challenging other teams. More than 7 days in advance is not allowed.
+Note that if you have multiple auction offers posted, if one is accepted then the others will be removed automatically - this is because a team may be available to race on multiple days, but not necessarily want to race _every_ one of those days. If you have an offer accepted into a fixture and wish to race an additional day, then a new additional auction should be recreated and offered again.
 
-Once you know your team availability for a specific day and time, first check on your team dashboard to see if a team within your challenge range has an existing offer you can accept:
+### Offer Expiry
 
-<img width="750" height="260" alt="Available_Offers" src="https://github.com/user-attachments/assets/d416f3f9-7c15-45fd-be75-a9f83d22971b" />
+**All Auction Offers expire approximately 24 hours before the start of the race window offered, no matter when they were created.**
 
+For example, an offer for 19:00 - 19:30 on a Saturday will expire at around approximately 19:00 on the Friday, whether it was published a day earlier or a week in advance.
 
-Pay attention to any special requests such as  a number requesting a 3v3 or 4v4:
+This allows a realistic amount of time for teams to get the sign-up link, get their riders signed up, and commit to the race.
 
-<img width="60" height="45" alt="3" src="https://github.com/user-attachments/assets/677a933d-3152-4eb0-b254-056ad002f6c8" />
+This also means a new offer must be for a window starting more than 24 hours away, otherwise the system will remove it. If you want to race in less than 24 hours, please use the direct [Discord challenge method](#making-a-challenge-manually-via-discordwebsite) instead.
 
-(This is a *request* so not against the rules to race 5v3 for example, but it is considered good practice and within the spirit of fair competition, to accommodate such requests.)
+### Accepting an Offer
 
+Once you know your team’s availability for a specific day and time, first check your team dashboard to see if a team within your challenge range has an existing offer you can accept:
 
-An open Auction Offer will show you the time ‘window’ that the team is offering to start the fixture:
+![Available_Offers](https://github.com/user-attachments/assets/d416f3f9-7c15-45fd-be75-a9f83d22971b)
 
-<img width="411" height="280" alt="start_time" src="https://github.com/user-attachments/assets/2ec6fb2f-74ec-49de-901e-c8cbfeee400e" />
+Pay attention to any special requests, such as a number requesting a 3v3 or 4v4:
 
+![3](https://github.com/user-attachments/assets/677a933d-3152-4eb0-b254-056ad002f6c8)
 
-Click ‘Accept Offer’ and then you can specify the start time within that window before it creates the Fixture:
+(This is a *request*, so it isn’t against the rules to race 5v3 for example, but it is considered good practice, and within the spirit of fair competition, to accommodate such requests.)
 
-<img width="340" height="250" alt="accepting" src="https://github.com/user-attachments/assets/a8bdfe0e-56ac-4b30-98ec-a64bb8fda6e7" />
+An open Auction Offer shows the time window in which the team is offering to start the fixture:
+
+![start_time](https://github.com/user-attachments/assets/2ec6fb2f-74ec-49de-901e-c8cbfeee400e)
+
+Click ‘Accept Offer’, then choose a start time within that window to create the Fixture:
+
+![accepting](https://github.com/user-attachments/assets/a8bdfe0e-56ac-4b30-98ec-a64bb8fda6e7)
 
 Accepting an offer is a **commitment to race** and cannot be cancelled later.
 
-If you don’t see an appropriate offer available, you can create your own to publish:
+### Creating an Offer
 
-Note that Offers have to be further than 24 hours in future from the point of creation otherwise the system removes them - to assume 2 teams won’t have time to both find 5 riders, choose a course, create the event and get everyone signed up in time. (If you want a race within 24 hours, you need to use the Discord method).
+If you don’t see a suitable offer, you can publish your own.
 
-Go to your team [dashboard page](https://ladder.cycleracing.club/dashboard) and scroll down to Availability Auctions. Here you can click ‘+Create New Auction Offer’.
+Go to your team [dashboard page](https://ladder.cycleracing.club/dashboard), scroll down to Availability Auctions and click ‘+Create New Auction Offer’.
 
-Check your timezone is shown correctly, select the date you want to race, and a time window for the race start e.g. 19:00 - 19:30.
-The system will show the local time, and the UTC time for the Auction.
-Use the buttons to make any special *requests* such as 3v3, 4v4, or steering off.
+Check your timezone is shown correctly, then select the date you want to race and a time window for the race start, e.g. 19:00 - 19:30. The system will show both the local time and the UTC time for the Auction. Use the buttons to make any special *requests*, such as 3v3, 4v4 or steering off.
 
-<img width="400" height="380" alt="new_offer" src="https://github.com/user-attachments/assets/6165b5b4-f5bf-422f-99b1-1201fbe93f6b" />
+![new_offer](https://github.com/user-attachments/assets/6165b5b4-f5bf-422f-99b1-1201fbe93f6b)
 
-To finish, click Cancel to cancel, or to publish - either click ‘+Create Auction Offer’ for a one off offer, or ‘Create Repeat Weekly’ if you want to offer the same slot every week.
+To finish, either click ‘+Create Auction Offer’ for a one-off offer, or ‘Create Repeat Weekly’ to offer the same slot every week. Click ‘Cancel’ if you don’t want to publish.
 
-Please remember that if another team accepts an offer then it is a commitment to race - you cannot cancel later because you forgot to delete an automatic recurring offer! The fixture would have to be re-arranged or the team unable to race would have to Forfeit - counting as a strike against the team.
+Remember that if another team accepts your offer, it is a commitment to race. You cannot cancel later because you forgot to delete an automatic recurring offer! The fixture would have to be re-arranged, or the team unable to race would have to Forfeit, which counts as a strike against the team.
 
 ## Making A Challenge Manually (via Discord/Website)
 
