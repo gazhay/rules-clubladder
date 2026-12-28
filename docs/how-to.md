@@ -91,7 +91,9 @@ If a rider on a roster has unlinked their Zwift account, there will be a warning
 ## Accepting / Creating an Auction Offer
 
 The preferred way to set up a challenge is the “availability auction” feature. It is quick and instantly shows available to all teams within range of challenge, both above, and below you.
-you can only offer auctions for up to 1 week in advance, the same rule as directly challenging other teams. More than 7 days in advance is not allowed.
+
+You can only offer auctions for up to 1 week in advance, the same rule as directly challenging other teams. More than 7 days in advance is not allowed.
+
 Note that if you have multiple auction offers posted, if one is accepted then the others will be removed automatically - this is because a team may be available to race on multiple days, but not necessarily want to race _every_ one of those days. If you have an offer accepted into a fixture and wish to race an additional day, then a new additional auction should be recreated and offered again.
 
 ### Offer Expiry
