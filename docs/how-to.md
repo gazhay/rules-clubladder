@@ -61,15 +61,15 @@ If a rider on a roster has unlinked their Zwift account, there will be a warning
 
 2. Navigate to the “Team” tab [1] and add your riders by their Zwift ID [2]. After riders have been added and undertaken their first race, they will be locked into the roster until the next transfer window.
 
-<img width="550" height="305" alt="image(1)" src="https://github.com/user-attachments/assets/acdd3a6b-1d86-461d-9851-1841c3caa966" />
+    <img width="550" height="305" alt="image(1)" src="https://github.com/user-attachments/assets/acdd3a6b-1d86-461d-9851-1841c3caa966" />
 
-3. As you add riders, the system will visualise which ranks can still be added to the team to keep it within the 3 rank spread rule. Your first rider can be anyone, after that it will show you which riders could be added and stay in range. *eg. Below I have added only bronze riders, so you could add any of these ranks and stay within a range of 3. If in this example you were to add a copper rider, the range would reduce so you could then only add to silver.*
+3. As you add riders, the system will show you the zMAP range that can still be added while keeping the team within the maximum spread of 1.2. Your first rider can be anyone with a valid zMAP value, and after that the range is based on the lowest and highest zMAP values already on the roster. _eg. If your riders range from 3.4 to 3.8 zMAP, you can add anyone from 2.6 to 4.6. If you then add a 4.4 rider, the range narrows to 3.2 to 4.6._ <br>For spread purposes only, any rider below 2.5 zMAP is treated as 2.5, and any rider above 5.8 is treated as 5.8. See the [Rules](https://gazhay.github.io/rules-clubladder/rules/) for what happens if a rider upgrades beyond the permitted spread.
 
-<img width="259" height="154" alt="Untitled 2" src="https://github.com/user-attachments/assets/a61bf9b7-77ba-4c96-bd10-28cb71b9c93a" />
+    <img width="225" height="144" alt="zmap spread" src="https://github.com/user-attachments/assets/ae1bb2e9-62f8-4ae0-8a03-f4bb9678da7a" />
 
 4. Riders who are eligible to be removed (see [Rules](https://gazhay.github.io/rules-clubladder/rules/)  - been inactive on ladder for a certain period etc.) may be removed from the roster by pressing the red X on the right of their stats. This is the same process for removing riders during the transfer window.
 
-<img width="270" height="195" alt="Untitled" src="https://github.com/user-attachments/assets/00c1d244-4809-4faa-874d-1a087298a278" />
+    <img width="270" height="195" alt="Untitled" src="https://github.com/user-attachments/assets/00c1d244-4809-4faa-874d-1a087298a278" />
 
 ## Assigning a Club Responsible Person / Club Admins
 
