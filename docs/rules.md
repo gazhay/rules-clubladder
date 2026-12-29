@@ -136,6 +136,7 @@ This does include if riders are on separate ladder teams but race for the same C
 ## 9. Data & Administrative Requirements
 
 1. All riders and teams must keep their data and information accurate and up to date, particularly where it impacts performance.
+<br> This includes accurate rider weight, which should be updated every 60 days at a minimum. Race Control can request weight verification at any time, for any reason, via the Spot Check process. Failure of weight verification within a reasonable /realistic range will result in a rider suspension of 30 days, or lifetime if considered Gross Misconduct or by refusal to verify entirely.
     1. If inaccurate data (weight, height, FTP etc) was used during a Ladder race, that leads to a rider deciding to have Zwift and/or ZwiftRacing.app to nullify the effort/result, it is the captain's responsibility to notify the Ladder Race Committee immediately to have DQ instated within 24 hours of the Ladder race, for Inaccurate Data.
     2. A weight verification is very different from the Zwift compMetrics weight. If a rider has manipulaster their Zwift compMetrics weight (intentionally or by accident e.g. by account sharing), that rider will be temporarily suspended from racing Ladder and not be eligible until such a time as Zwift reports a more correct value for them.
        e.g. If you account share and someone sets a PB and your Zwift weight gets “stuck” 30kg lighter than you verify at - you are suspended until you have Zwift reset it correctly.
