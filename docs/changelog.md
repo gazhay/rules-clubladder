@@ -4,6 +4,7 @@ All notable changes to the rulebook will be documented here.
 
 ### 29.12.2026
 * Update to [Creating & Editing A Team](https://gazhay.github.io/rules-clubladder/how-to/#creating-editing-a-team) wording from vELO to zMAP.
+* Update to [Data & Administrative Requirements](https://gazhay.github.io/rules-clubladder/rules/#9-data-administrative-requirements) that rider weights are to be updated every 60 days as minimum.
 
 ### 28.12.2026
 * Update to [Auction Offers](https://gazhay.github.io/rules-clubladder/how-to/#accepting-creating-an-auction-offer) wording.
